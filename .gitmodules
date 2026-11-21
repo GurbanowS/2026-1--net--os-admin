@@ -4,9 +4,3 @@
 [submodule "template/presentation"]
 	path = template/presentation
 	url = https://github.com/yamadharma/academic-presentation-markdown-template.git
-<<<<<<< HEAD
-=======
-[submodule "template/code"]
-	path = template/code
-	url = https://github.com/yamadharma/net-os-admin-lab-code.git
->>>>>>> origin2/master
