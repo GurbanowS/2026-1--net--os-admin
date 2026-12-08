@@ -52,7 +52,7 @@ dnf -y install mariadb mariadb-server
 systemctl start mariadb
 systemctl enable mariadb
 ```
-
+ 
 ![Запуск службы MariaDB и включение автозапуска](image/2.png){#fig-002}
 
 Для проверки прослушиваемых сетевых портов использовал команду `ss -tulpen | grep mysql`. На представленном снимке результат выполнения команды не отображён.
